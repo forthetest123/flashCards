@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flashcard</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    
+    <div id="mainContent">
+        <section id="sectionForm">
+            <div id="divForm">
+                <form action="" id="formCard">
+                    <label for="question">
+                        Question
+                        <input type="text" name="question" id="question" 
+                            placeholder="Question" 
+                            required>
+                    </label>
+                    <label for="answer">
+                        Answer
+                        <input type="text" name="answer" id="answer"
+                            placeholder="Answer" 
+                            required>
+                    </label>
+                    <button type="submit" id="submitAddCard">ADD-CARD</button>
+                </form>
+            </div>
+        </section>
+
+        <section id="sectionListCard">
+            <div id="divListCard">
+                <div id="divShowListCard"></div>
+            </div>
+        </section>
+    </div>
+
+<script type="module" src="./js/main.js"></script>
+    
+</body>
+</html>

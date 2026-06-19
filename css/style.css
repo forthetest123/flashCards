@@ -1,0 +1,12 @@
+
+:root {
+    --bor-ra : 10px;
+    --border : 1px solid black;
+    --pad-basic : 5px;
+    --mar-basic : 5px;
+}
+
+.card-list{
+    border: var(--border);
+    margin: var(--mar-basic);
+}
