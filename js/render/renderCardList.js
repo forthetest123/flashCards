@@ -1,4 +1,3 @@
-
 export function renderCardList({state,elements}){
     
     if(state.cards.data.length === 0){
@@ -16,21 +15,29 @@ export function renderCardList({state,elements}){
         const pQuest = document.createElement("p");
         const pAnswer = document.createElement("p");
         const btnDelete = document.createElement("button");
+        const btnEdit = document.createElement("button");
 
         div.classList.add("card-list");
         pQuest.classList.add("p-quest");
         pAnswer.classList.add("p-answer");
         btnDelete.classList.add("btn-delete-card");
+        btnEdit.classList.add("btn-edit-card");
 
         pQuest.textContent = data.question;
         pAnswer.textContent = data.answer;
         btnDelete.textContent = "Delete";
+        btnEdit.textContent = "Edit";
 
         btnDelete.dataset.id = data.id;
+        btnDelete.dataset.type = "delete";
+
+        btnEdit.dataset.id = data.id;
+        btnEdit.dataset.type = "edit";
 
         div.appendChild(pQuest);
         div.appendChild(pAnswer);
         div.appendChild(btnDelete);
+        div.appendChild(btnEdit);
 
         divAllCard.appendChild(div);
     });

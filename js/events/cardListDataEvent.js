@@ -1,9 +1,46 @@
-import { deleteCardData } from "../action/cardDataListAction.js";
+import { renderModalDelete , renderModalEdit } from "../render/renderModal.js";
+import { deleteCardData , editCardData} from "../action/cardDataListAction.js";
 
 export function eventListCardData({state,elements,renderApp}){
     elements.ui.list.divShowListCard.addEventListener("click",(event)=>{
-            const idCard = event.target.dataset.id;
+            // event.preventDefault();
 
-            deleteCardData({state,elements,renderApp},idCard)
+            const idCard = event.target.dataset.id;
+            const type = event.target.dataset.type;
+
+            if(type === "delete"){
+                state.list.deleteId = idCard;
+                renderModalDelete({state,elements,renderApp})
+            }
+
+            if(type === "edit"){
+                state.list.editId = idCard;
+                renderModalEdit({state,elements,renderApp})
+            }
+
+            const idCardModalDelete = event.target.dataset.idModalDelete;
+            const typeModalDelete = event.target.dataset.typeModalDelete;
+
+            if(typeModalDelete === "modalDelete"){
+                deleteCardData({state,elements,renderApp})
+            }
+
+            if(typeModalDelete === "modalDeleteCancel"){
+                state.list.deleteId = null;
+                renderApp({state,elements})
+            }
+
+            const idCardModalEdit = event.target.dataset.idModalEdit;
+            const typeModalEdit = event.target.dataset.typeModalEdit;
+
+            if(typeModalEdit === "modalEdit"){
+                editCardData({state,elements,renderApp})
+            }
+
+            if(typeModalEdit === "modalEditCancel"){
+                state.list.editId = null;
+                renderApp({state,elements})
+            }
+
         })
 }
