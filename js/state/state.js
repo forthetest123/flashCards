@@ -9,4 +9,8 @@ export const state = {
             deleteId:null,
             editId:null,
         },
+    search:{
+        search:"",
+        data:[],
+    }
 }

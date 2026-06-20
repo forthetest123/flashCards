@@ -8,6 +8,10 @@ export const elements = {
             answerInput : document.querySelector("#answer"),
     },
 
+    search:{
+        inputSearchCard : document.querySelector("#inputSearchCard"),
+    },
+
     ui:{
         list :{
             divShowListCard : document.querySelector("#divShowListCard"),

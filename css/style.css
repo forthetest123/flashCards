@@ -33,3 +33,15 @@
     max-width: 500px;       /* จำกัดความกว้างไม่ให้เต็มจอเกินไปในคอม */
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2); /* เงาหนาเพิ่มมิติ */
 }
+
+#mainContent{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+#divListCard{
+    width: 600px;
+}

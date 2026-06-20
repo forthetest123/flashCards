@@ -1,3 +1,5 @@
+import { searchCardData } from "../action/searchCardDataAction.js";
+
 export function renderCardList({state,elements}){
     
     if(state.cards.data.length === 0){
@@ -10,7 +12,11 @@ export function renderCardList({state,elements}){
 
     let divAllCard = document.createElement("div");
 
-    state.cards.data.forEach(data => {
+    let data = [...state.cards.data];
+
+    data = searchCardData({state,elements},data);
+
+    data.forEach(data => {
         const div = document.createElement("div");
         const pQuest = document.createElement("p");
         const pAnswer = document.createElement("p");
