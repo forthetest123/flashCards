@@ -5,7 +5,9 @@
     --pad-basic : 5px;
     --mar-basic : 5px;
 }
-
+h1 {
+  white-space: pre-line;
+}
 .card-list{
     border: var(--border);
     margin: var(--mar-basic);
@@ -40,8 +42,57 @@
     gap: 20px;
     justify-content: center;
     align-items: center;
+
+}
+
+.div-card-bg{
+    display: flex;
+    flex-direction: column;
+    border: var(--border);
+    width: 100%;
+    gap: 20px;
+}
+.div-card-content{
+    width: 100%;
+    border: var(--border);
+    display: flex;
+    justify-content: center;
+}
+.div-card{
+    width: 600px;
+    max-width: 500px;
+    height: auto;
+    border: var(--border);
+    padding: var(--pad-basic);
+    margin: var(--mar-basic);
+    text-align: center ;
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.div-card:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.12);
+}
+
+#sectionTest{
+    width: 100%;
+}
+
+.div-text{
+    text-align: center;
+}
+.div-score{
+    text-align: center;
 }
 
 #divListCard{
     width: 600px;
+}
+#divShowListCard{
+    text-align: center;
+}
+.display-none{
+    display: none;
 }

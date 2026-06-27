@@ -2,20 +2,34 @@
 export const elements = {
 
     cards:{
-            formCard : document.querySelector("#formCard"),
-            submitAddCard : document.querySelector("#submitAddCard"),
-            questionInput : document.querySelector("#question"),
-            answerInput : document.querySelector("#answer"),
+        sectionForm : document.querySelector("#sectionForm"),
+        formCard : document.querySelector("#formCard"),
+        submitAddCard : document.querySelector("#submitAddCard"),
+        questionInput : document.querySelector("#question"),
+        answerInput : document.querySelector("#answer"),
+            
+    },
+
+    list:{
+        sectionListCard : document.querySelector("#sectionListCard"),
     },
 
     search:{
+        sectionSearch : document.querySelector("#sectionSearch"),
         inputSearchCard : document.querySelector("#inputSearchCard"),
+    },
+
+    test:{
+        sectionTest : document.querySelector("#sectionTest"),
     },
 
     ui:{
         list :{
             divShowListCard : document.querySelector("#divShowListCard"),
         },
+        test:{
+            divTest : document.querySelector("#divTest"),
+        }
     },
 
     modal:{
@@ -32,5 +46,11 @@ export const elements = {
             btnCancelModalEdit : document.querySelector(".btn-cancel-modal-edit"),
         },
     },
+    mode:{
+        navSelectMode : document.querySelector("#navSelectMode"),
+        btnAddCard : document.querySelector("#addCard"),
+        btnSearchCard: document.querySelector("#searchCard"),
+        btnTestCard : document.querySelector("#testCard"),
+    }
     
 }
